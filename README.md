@@ -1,11 +1,12 @@
-# hi, i'm adon 🫡
+# Hi, I'm Adon 🫡
 
-i'm a computer engineering student, passionate and curious about solving real world problems with software.
+Currently in my 3B term, studying Computer Engineering at the University of Waterloo. 
+
+I'm passionate about building software that solves real-world problems, from full-stack web apps to embedded firmware.
 
 ---
-currently, i'm:
-- completing my third year at [waterloo](https://uwaterloo.ca/future-students/programs/computer-engineering)
-- interning at [mda space](https://mda.space/article/mda-space-awarded-contract-extension-robotics-operations-international-space-station) - MSS ground support software
+My internships have taken me through robotics (MDA Space), manufacturing (Toyota), financial intelligence (FINTRAC), and energy (OPG). I'm seeking a 2027 internship where I can contribute to production-grade software.
+
 ---
 
-check out my [portfolio](https://adonojha.com) for more info!
+Check out my [portfolio](https://adonojha.com) for more info!
